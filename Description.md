@@ -3,7 +3,11 @@ reprof is a secondary structure prediction program. Prediction accuracy goes fro
 # Secondary Structure
 The secondary structure of a protein refers to its three dimensional form of local segments governed by the patterns of hydrogen bonds. This hydrogen bonds are formed between amine hydrogen and carbonyl oxygen atoms contained in the backbone peptide bonds of the protein. Secondary structure does not describe the specific identity of amino acids in the protein which are defined as the primary structure, nor the global atomic positions in three-dimensional space, which are considered to be tertiary structure. [2]
 Types
-There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types:                Alpha Helix                                   Beta Sheets
+There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types: 
+Alpha Helix
+![Alpha-helix](https://drive.google.com/file/d/0By_QspOgAMatbTNhdVNYTnJYbG8/view?usp=sharing)
+Beta Sheets
+![Beta sheets](https://drive.google.com/file/d/0By_QspOgAMatYWZfYVRxYkQ1VjA/view?usp=sharing)
 Those proteins who fail to have any of these conformations are random coils [4] 
 The importance secondary structure prediction
 Secondary structure prediction is easier to achieve than tertiary structure prediction, and it could form a scaffold for a further 3D structure description of some proteins.
@@ -11,6 +15,7 @@ Through repeating patterns, location of the ordered structures, etc., it can add
 Implementation
 The algorithm's implementation first started in Mar 24, 2011 and the language chosen was Perl. The only developers were: ● Guy Yachdav ● Peter Hönigschmid ● Laszlo Kajan We found that reprof algorithm is explained in [1] [3] [5]. 
 # Algorithm description
+![Neural Network foto](https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing)
 Firstly, we load SWISSPROT database. We will perform an homology targeted sortment in three steps: 1. BLAST: Global alignment.
 2. MaxHom: Re-examination.
 3. Filter: Length dependent cut off (25%+5%).
