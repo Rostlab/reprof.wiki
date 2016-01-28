@@ -60,6 +60,6 @@ Comparing reprof to similar methods [3] found out:
 
 [3] Rost, B., & Sander, C. (1993). Prediction of protein secondary structure at better than 70% accuracy. Journal of molecular biology, 232(2), 584-599. 
 
-[4] MSOE Center for BioMolecular Modeling (1995- 2016) Visualizing Complex Protein Structures http://cbm.msoe.edu/teachingResources/proteinStructure /secondary.html
+[4] MSOE Center for BioMolecular Modeling (1995- 2016) Visualizing Complex Protein Structures http://cbm.msoe.edu/teachingResources/proteinStructure/secondary.html
 
 [5] Rost, B., & Sander, C. (1994). Combining evolutionary information and neural networks to predict protein secondary structure. Proteins: Structure, Function, and Bioinformatics, 19(1), 55-72.
