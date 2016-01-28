@@ -3,7 +3,8 @@ reprof is a secondary structure prediction program. Prediction accuracy goes fro
 # Secondary Structure
 The secondary structure of a protein refers to its three dimensional form of local segments governed by the patterns of hydrogen bonds. This hydrogen bonds are formed between amine hydrogen and carbonyl oxygen atoms contained in the backbone peptide bonds of the protein. Secondary structure does not describe the specific identity of amino acids in the protein which are defined as the primary structure, nor the global atomic positions in three-dimensional space, which are considered to be tertiary structure. [2]
 Types
-There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types: 
+There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types:
+ 
 *Alpha Helix
 *Beta Sheets
 
@@ -19,7 +20,7 @@ The algorithm's implementation first started in Mar 24, 2011 and the language ch
 
 We found that reprof algorithm is explained in [1] [3] [5]. 
 # Algorithm description
-![Neural Network foto](https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing)
+https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing
 Firstly, we load SWISSPROT database. We will perform an homology targeted sortment in three steps: 
 
 1. BLAST: Global alignment.
@@ -40,6 +41,7 @@ The output node gives the result of the sum from the different probabilities ret
 Out of 128 proteins, 108 were chosen for training.
 7 fold was used for training.
 Comparing reprof to similar methods [3] found out: 
+
 1) The overall accuracy is 70.8% (about 6% above). 
 
 2) The improvement in per residue accuracy is particularly significant for ß-sheet. 
