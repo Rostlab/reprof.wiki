@@ -3,7 +3,9 @@ reprof is a secondary structure prediction program. Prediction accuracy goes fro
 # Secondary Structure
 The secondary structure of a protein refers to its three dimensional form of local segments governed by the patterns of hydrogen bonds. This hydrogen bonds are formed between amine hydrogen and carbonyl oxygen atoms contained in the backbone peptide bonds of the protein. Secondary structure does not describe the specific identity of amino acids in the protein which are defined as the primary structure, nor the global atomic positions in three-dimensional space, which are considered to be tertiary structure. [2]
 Types
-There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types:
+There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc. 
+
+Seven of them may be classified inside this two major types:
  
 * Alpha Helix
 * Beta Sheets
