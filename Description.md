@@ -13,7 +13,10 @@ The importance secondary structure prediction
 Secondary structure prediction is easier to achieve than tertiary structure prediction, and it could form a scaffold for a further 3D structure description of some proteins.
 Through repeating patterns, location of the ordered structures, etc., it can address certain very important aspects regarding the protein’s function, evolutionary information, location within the cell…
 Implementation
-The algorithm's implementation first started in Mar 24, 2011 and the language chosen was Perl. The only developers were: ● Guy Yachdav ● Peter Hönigschmid ● Laszlo Kajan We found that reprof algorithm is explained in [1] [3] [5]. 
+The algorithm's implementation first started in Mar 24, 2011 and the language chosen was Perl. The only developers were: 
+*Guy Yachdav 
+*Peter Hönigschmid *Laszlo Kajan 
+We found that reprof algorithm is explained in [1] [3] [5]. 
 # Algorithm description
 ![Neural Network foto](https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing)
 Firstly, we load SWISSPROT database. We will perform an homology targeted sortment in three steps: 1. BLAST: Global alignment.
@@ -32,6 +35,9 @@ Out of 128 proteins, 108 were chosen for training.
 7 fold was used for training.
 Comparing reprof to similar methods [3] found out: 1) The overall accuracy is 70.8% (about 6% above). 2) The improvement in per residue accuracy is particularly significant for ß-sheet. 3) The length distribution prediction is much more protein-like. 4) The reliability is two times higher than the average
 # References
-[1] Rost, B. (1996). PHD: predicting 1D protein structure byprofile based neural networks. Methods Enzymol, 266, 525-539. [2] Kabsch W, Sander C (Dec 1983). Dictionary of protein secondary structure: pattern recognition of hydrogen-bonded and geometrical features. Biopolymers 22 (12): 2577–2637. [3] Rost, B., & Sander, C. (1993). Prediction of protein secondary structure at better than 70% accuracy. Journal of molecular biology, 232(2), 584-599. [4] MSOE Center for BioMolecular Modeling (1995- 2016) Visualizing Complex Protein Structures http://cbm.msoe.edu/teachingResources/proteinStructure /secondary.html
+[1] Rost, B. (1996). PHD: predicting 1D protein structure byprofile based neural networks. Methods Enzymol, 266, 525-539. 
+[2] Kabsch W, Sander C (Dec 1983). Dictionary of protein secondary structure: pattern recognition of hydrogen-bonded and geometrical features. Biopolymers 22 (12): 2577–2637. 
+[3] Rost, B., & Sander, C. (1993). Prediction of protein secondary structure at better than 70% accuracy. Journal of molecular biology, 232(2), 584-599. 
+[4] MSOE Center for BioMolecular Modeling (1995- 2016) Visualizing Complex Protein Structures http://cbm.msoe.edu/teachingResources/proteinStructure /secondary.html
 References
 [5] Rost, B., & Sander, C. (1994). Combining evolutionary information and neural networks to predict protein secondary structure. Proteins: Structure, Function, and Bioinformatics, 19(1), 55-72.
