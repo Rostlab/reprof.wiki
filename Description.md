@@ -5,8 +5,8 @@ The secondary structure of a protein refers to its three dimensional form of loc
 Types
 There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types:
  
-*Alpha Helix
-*Beta Sheets
+* Alpha Helix
+* Beta Sheets
 
 Those proteins who fail to have any of these conformations are random coils [4] 
 ## The importance secondary structure prediction
