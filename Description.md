@@ -17,6 +17,7 @@ The algorithm's implementation first started in Mar 24, 2011 and the language ch
 * Guy Yachdav 
 * Peter Hönigschmid 
 * Laszlo Kajan
+
 We found that reprof algorithm is explained in [1] [3] [5]. 
 # Algorithm description
 ![Neural Network foto](https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing)
