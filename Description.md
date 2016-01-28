@@ -6,6 +6,7 @@ Types
 There are eight secondary structures that differ in angle, number of residues per turn, parallel or antiparallel, etc,. Seven of them may be classified inside this two major types: 
 Alpha Helix
 ![Alpha-helix](https://drive.google.com/file/d/0By_QspOgAMatbTNhdVNYTnJYbG8/view?usp=sharing)
+[[https://drive.google.com/file/d/0By_QspOgAMatbTNhdVNYTnJYbG8/view?usp=sharing|alt=octocat]]
 Beta Sheets
 ![Beta sheets](https://drive.google.com/file/d/0By_QspOgAMatYWZfYVRxYkQ1VjA/view?usp=sharing)
 Those proteins who fail to have any of these conformations are random coils [4] 
