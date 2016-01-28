@@ -21,9 +21,13 @@ We found that reprof algorithm is explained in [1] [3] [5].
 # Algorithm description
 ![Neural Network foto](https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing)
 Firstly, we load SWISSPROT database. We will perform an homology targeted sortment in three steps: 
+
 1. BLAST: Global alignment.
+
 2. MaxHom: Re-examination.
+
 3. Filter: Length dependent cut off (25%+5%).
+
 # Algorithm description
 ## First layer
 A window of 7 residues is centered at each amino acid.
