@@ -65,3 +65,14 @@ Comparing reprof to similar methods [3] found out:
 [4] MSOE Center for BioMolecular Modeling (1995- 2016) Visualizing Complex Protein Structures http://cbm.msoe.edu/teachingResources/proteinStructure/secondary.html
 
 [5] Rost, B., & Sander, C. (1994). Combining evolutionary information and neural networks to predict protein secondary structure. Proteins: Structure, Function, and Bioinformatics, 19(1), 55-72.
+
+# Slides
+
+1st Presentation
+https://docs.google.com/presentation/d/1cltCaO6TDi-RXeRGLOITAXVpdgjg0uE3YqPwF2rdcfY/edit?usp=sharing
+
+2nd Presentation
+https://docs.google.com/presentation/d/1BRKVOn247z1WlMTH4FqzKIa_ZCSwzsM4zPh2xgwksR4/edit?usp=sharing
+
+3rd Presentation
+https://docs.google.com/presentation/d/1PobpJEtl3MY1F1NT3rBSl1MgE9yBPuZIaHAqAfhUmrI/edit?usp=sharing
