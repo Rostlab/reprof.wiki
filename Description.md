@@ -24,7 +24,7 @@ We found that reprof algorithm is explained in [1] [3] [5].
 # Algorithm description
 A graphical overview of the method can be found in the following link:
 
-https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view?usp=sharing
+https://drive.google.com/file/d/0By_QspOgAMatZGlVMS1YTmk2X0k/view
 
 Firstly, we load SWISSPROT database. We will perform an homology targeted sortment in three steps: 
 
